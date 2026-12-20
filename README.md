@@ -32,15 +32,13 @@ I enjoy taking on challenges that combine creativity, logic and practical proble
 
 <div align="center">
 
-[![HTML-CSE24](https://github-readme-stats.vercel.app/api/pin/?username=rounika-tiwari&repo=HTML-CSE24&theme=midnight-purple)](https://github.com/rounika-tiwari/HTML-CSE24)
-[![Project CSE-25](https://github-readme-stats.vercel.app/api/pin/?username=rounika-tiwari&repo=Project.CSE-25&theme=midnight-purple)](https://github.com/rounika-tiwari/Project.CSE-25)
-[![Security Incident Detection](https://github-readme-stats.vercel.app/api/pin/?username=rounika-tiwari&repo=Security-incident-detection-&theme=midnight-purple)](https://github.com/rounika-tiwari/Security-incident-detection-)
+<a href="https://github.com/rounika-tiwari/HTML-CSE24"><img src="./assets/project-amazon.svg" width="49%" alt="Amazon Clone" /></a>
+<a href="https://github.com/rounika-tiwari/Project.CSE-25"><img src="./assets/project-cse25.svg" width="49%" alt="Project CSE-25" /></a>
+<a href="https://github.com/rounika-tiwari/Security-incident-detection-"><img src="./assets/project-detection.svg" width="49%" alt="Security Incident Detection" /></a>
 
 </div>
 
-- [HTML-CSE24](https://github.com/rounika-tiwari/HTML-CSE24) — Amazon-inspired frontend clone.
-- [Project.CSE-25](https://github.com/rounika-tiwari/Project.CSE-25)
-- [Security Incident Detection](https://github.com/rounika-tiwari/Security-incident-detection-)
+<p align="center"><sub>Click a project card to explore its repository.</sub></p>
 
 ## ✦ Portfolio
 

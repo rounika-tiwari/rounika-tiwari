@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="112" viewBox="0 0 900 112">
+<defs><linearGradient id="bg"><stop stop-color="#110c20"/><stop offset=".55" stop-color="#25133e"/><stop offset="1" stop-color="#101329"/></linearGradient><linearGradient id="edge"><stop stop-color="#c084fc"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#67e8f9"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<rect x="2" y="2" width="896" height="108" rx="16" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g fill="none" stroke="url(#edge)" stroke-width="2" opacity=".75"><path d="M20 34V18H90 M810 94H880V78"/><animate attributeName="opacity" values=".8;.3;.8;.6;.8" dur="3.8s" repeatCount="indefinite"/></g>
+<g fill="#67e8f9"><circle cx="35" cy="55" r="4"/><circle cx="865" cy="55" r="4"/><animate attributeName="opacity" values="1;.4;1;1;.65;1" dur="2.8s" repeatCount="indefinite"/></g>
+<text x="450" y="48" text-anchor="middle" font-family="monospace" font-size="23" font-weight="bold" fill="#e9d5ff">CONTRIBUTION MATRIX</text>
+<text x="450" y="75" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="3" fill="#67e8f9">GITHUB ACTIVITY  /  LIVE FEED</text>
+<path d="M290 91H610" stroke="url(#edge)" stroke-width="2" opacity=".7"><animate attributeName="opacity" values=".7;.2;.7" dur="2s" repeatCount="indefinite"/></path>
+</svg>

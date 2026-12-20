@@ -13,7 +13,6 @@
 
 - 🎓 Second-year B.Tech CSE student at ABES Engineering College
 - 💻 Interested in full-stack development and building useful projects
-- 🚀 Events & Planning member at E-Cell ABESEC and part of the NEC team
 - 🌱 Learning through hands-on projects and DSA
 
 ## ✦ Tech stack
@@ -24,16 +23,28 @@
 
 </div>
 
-## ✦ Featured projects
+## ✦ Projects
 
 <div align="center">
 
 [![HTML-CSE24](https://github-readme-stats.vercel.app/api/pin/?username=rounika-tiwari&repo=HTML-CSE24&theme=midnight-purple)](https://github.com/rounika-tiwari/HTML-CSE24)
-[![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=rounika-tiwari&repo=Portfolio&theme=midnight-purple)](https://github.com/rounika-tiwari/Portfolio)
+[![Project CSE-25](https://github-readme-stats.vercel.app/api/pin/?username=rounika-tiwari&repo=Project.CSE-25&theme=midnight-purple)](https://github.com/rounika-tiwari/Project.CSE-25)
+[![Security Incident Detection](https://github-readme-stats.vercel.app/api/pin/?username=rounika-tiwari&repo=Security-incident-detection-&theme=midnight-purple)](https://github.com/rounika-tiwari/Security-incident-detection-)
 
 </div>
 
 - [HTML-CSE24](https://github.com/rounika-tiwari/HTML-CSE24) — Amazon-inspired frontend clone.
+- [Project.CSE-25](https://github.com/rounika-tiwari/Project.CSE-25)
+- [Security Incident Detection](https://github.com/rounika-tiwari/Security-incident-detection-)
+
+## ✦ Portfolio
+
+<div align="center">
+
+[![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=rounika-tiwari&repo=Portfolio&theme=midnight-purple)](https://github.com/rounika-tiwari/Portfolio)
+
+</div>
+
 - [Portfolio](https://github.com/rounika-tiwari/Portfolio) — Personal portfolio project.
 
 ## ✦ GitHub activity

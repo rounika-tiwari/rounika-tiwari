@@ -11,9 +11,14 @@
 
 ## ✦ About me
 
-- 🎓 Second-year B.Tech CSE student at ABES Engineering College
-- 💻 Interested in full-stack development and building useful projects
-- 🌱 Learning through hands-on projects and DSA
+I'm a second-year B.Tech Computer Science student at ABES Engineering College with a passion for turning ideas into functional, user-friendly digital experiences.
+
+- **Currently exploring:** Full-stack development with the MERN stack.
+- **Building with:** React, Node.js, JavaScript, Python and C++.
+- **Strengthening:** Data structures, algorithms and problem-solving.
+- **My approach:** Learn by building, experiment with new technologies and improve with every project.
+
+I enjoy taking on challenges that combine creativity, logic and practical problem-solving.
 
 ## ✦ Tech stack
 

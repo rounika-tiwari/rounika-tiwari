@@ -44,13 +44,17 @@ I enjoy taking on challenges that combine creativity, logic and practical proble
 
 <div align="center">
 
-[![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=rounika-tiwari&repo=Portfolio&theme=midnight-purple)](https://github.com/rounika-tiwari/Portfolio)
+<a href="https://github.com/rounika-tiwari/Portfolio"><img src="./assets/portfolio-card.svg" width="85%" alt="Explore my portfolio repository" /></a>
 
 </div>
 
-- [Portfolio](https://github.com/rounika-tiwari/Portfolio) — Personal portfolio project.
-
 ## ✦ GitHub activity
+
+<div align="center">
+
+<img src="./assets/activity-header.svg" width="85%" alt="GitHub activity" />
+
+</div>
 
 <div align="center">
 

@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: '17 2 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/contribution_matrix.py'
+      - '.github/workflows/contribution-matrix.yml'
 permissions:
   contents: write
 jobs:

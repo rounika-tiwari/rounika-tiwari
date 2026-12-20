@@ -53,7 +53,7 @@
 
 <img src="./assets/contribution-header.svg" width="90%" alt="Contribution matrix" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rounika-tiwari&bg_color=110c20&color=e9d5ff&line=c084fc&point=67e8f9&area=true&area_color=8b5cf6&custom_title=Contribution%20Activity&hide_border=false&border_color=7653a4" width="100%" alt="Contribution activity graph" />
+<img src="./assets/contribution-matrix.svg" width="100%" alt="Contribution calendar — updated daily" />
 
 </div>
 

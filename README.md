@@ -51,17 +51,13 @@
 
 <img src="./assets/activity-header.svg" width="85%" alt="GitHub activity" />
 
-<img src="./assets/contribution-header.svg" width="90%" alt="Contribution matrix" />
-
-<img src="./assets/contribution-matrix.svg" width="100%" alt="Contribution calendar — updated daily" />
-
 </div>
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=rounika-tiwari&show_icons=true&bg_color=110c20&title_color=c084fc&text_color=e9d5ff&icon_color=67e8f9&border_color=7653a4" alt="GitHub statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rounika-tiwari&layout=compact&bg_color=110c20&title_color=c084fc&text_color=e9d5ff&icon_color=67e8f9&border_color=7653a4" alt="Most used languages" />
-<img src="https://streak-stats.demolab.com?user=rounika-tiwari&bg_color=110c20&title_color=c084fc&text_color=e9d5ff&icon_color=67e8f9&border_color=7653a4" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=rounika-tiwari&background=110C20&border=7653A4&stroke=7653A4&ring=C084FC&fire=C084FC&currStreakNum=E9D5FF&sideNums=E9D5FF&currStreakLabel=C084FC&sideLabels=E9D5FF&dates=C4B5FD&theme=dark" alt="Contribution streak" />
 
 </div>
 

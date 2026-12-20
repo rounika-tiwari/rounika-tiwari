@@ -45,9 +45,11 @@
 
 </div>
 
+## ✦ My activities
+
 <div align="center">
 
-<img src="./assets/activity-header.svg" width="100%" alt="GitHub activity" />
+<img src="./assets/activity-header.svg" width="85%" alt="GitHub activity dashboard" />
 
 </div>
 

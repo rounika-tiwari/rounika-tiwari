@@ -11,14 +11,11 @@
 
 ## ✦ About me
 
-I'm a second-year B.Tech Computer Science student at ABES Engineering College with a passion for turning ideas into functional, user-friendly digital experiences.
+<div align="center">
 
-- **Currently exploring:** Full-stack development with the MERN stack.
-- **Building with:** React, Node.js, JavaScript, Python and C++.
-- **Strengthening:** Data structures, algorithms and problem-solving.
-- **My approach:** Learn by building, experiment with new technologies and improve with every project.
+<img src="./assets/about-terminal.svg" width="90%" alt="Terminal introduction: Rounika Tiwari, second-year B.Tech CSE student at ABES Engineering College; exploring MERN, React and Node.js; learning DSA, Python and C++." />
 
-I enjoy taking on challenges that combine creativity, logic and practical problem-solving.
+</div>
 
 ## ✦ Tech stack
 
@@ -58,9 +55,9 @@ I enjoy taking on challenges that combine creativity, logic and practical proble
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rounika-tiwari&show_icons=true&theme=midnight-purple&hide_border=true" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rounika-tiwari&layout=compact&theme=midnight-purple&hide_border=true" alt="Most used languages" />
-<img src="https://streak-stats.demolab.com?user=rounika-tiwari&theme=midnight-purple&hide_border=true" alt="Contribution streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=rounika-tiwari&show_icons=true&bg_color=110c20&title_color=c084fc&text_color=e9d5ff&icon_color=67e8f9&border_color=7653a4" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rounika-tiwari&layout=compact&bg_color=110c20&title_color=c084fc&text_color=e9d5ff&icon_color=67e8f9&border_color=7653a4" alt="Most used languages" />
+<img src="https://streak-stats.demolab.com?user=rounika-tiwari&bg_color=110c20&title_color=c084fc&text_color=e9d5ff&icon_color=67e8f9&border_color=7653a4" alt="Contribution streak" />
 
 </div>
 
